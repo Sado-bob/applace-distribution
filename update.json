@@ -5,9 +5,8 @@
                      "sha256":  "48a6ba1673af8c902db9ac884ceb80bf8584bae2e2674ed71b1dfff781ef6a91",
                      "size":  37827459
                  },
-    "pack":  {
-                 "version":  "1.1.1",
-                 "sha256":  "410bc1dbcc80c7b613d533b10d503ae1eb721048c16405b465b6bfc9567bcf97",
-                 "size":  14419973
-             }
-}
+    "pack": {
+        "version": "1.1.3",
+        "sha256": "1e740293321bc36e6d039f73328e89602fc3dbe01da95e5eb1a8590928821ba0",
+        "size": 14455284
+    }
