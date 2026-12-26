@@ -1,0 +1,13 @@
+{
+    "schemaVersion":  1,
+    "launcher":  {
+                     "version":  "0.9.1",
+                     "sha256":  "ebe78d43fb65732a6355d176078326bef5461ebbea434a2006e04f6735bb63ef",
+                     "size":  37823513
+                 },
+    "pack":  {
+                 "version":  "1.0.1",
+                 "sha256":  "dc60d8be0e6cc166b76f5200b361093dd867cd998b5cf6215aeb1d53aa21db84",
+                 "size":  14491747
+             }
+}
